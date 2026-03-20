@@ -1,4 +1,3 @@
-// src/components/products/ProductGrid.tsx
 'use client'
 
 import { memo, useMemo } from 'react'

@@ -1,4 +1,3 @@
-// src/lib/api/endpoints.ts
 import { apiClient } from './client'
 import type { Product, Category, LoginCredentials, AuthResponse } from '@/types'
 

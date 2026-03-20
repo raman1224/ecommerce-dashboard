@@ -1,4 +1,3 @@
-// src/components/home/NewsletterSection.tsx
 import Button from '@/components/ui/Button'
 
 export default function NewsletterSection() {

@@ -7,7 +7,7 @@
       "esnext"
     ],
     "allowJs": true,
-    "skipLibCheck": true,
+"types": ["jest", "node", "@testing-library/jest-dom"],    "skipLibCheck": true,
     "strict": true,
     "noEmit": true,
     "esModuleInterop": true,

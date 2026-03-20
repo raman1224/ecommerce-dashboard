@@ -1,10 +1,8 @@
-// src/app/products/[id]/ProductDetails.tsx
 'use client'
 
 import { useState, useCallback } from 'react'
 import Image from 'next/image'
 import Link from 'next/link'
-import { motion } from 'framer-motion'
 import type { Product } from '@/types'
 import { useAppDispatch } from '@/hooks/useAppSelector'
 import { addToCart } from '@/store/slices/cartSlice'
@@ -165,7 +163,6 @@ export default function ProductDetails({ product }: ProductDetailsProps) {
         </div>
       </div>
 
-      {/* Related products could go here */}
     </div>
   )
 }

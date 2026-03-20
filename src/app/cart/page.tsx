@@ -1,4 +1,3 @@
-// src/app/cart/page.tsx
 'use client'
 
 import { motion } from 'framer-motion'

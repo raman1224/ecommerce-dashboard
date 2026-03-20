@@ -1,4 +1,3 @@
-// src/components/auth/LoginModal.tsx
 'use client'
 
 import { useState, FormEvent, memo, useCallback } from 'react'

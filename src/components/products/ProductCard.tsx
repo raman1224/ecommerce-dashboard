@@ -1,4 +1,3 @@
-// src/components/products/ProductCard.tsx
 'use client'
 
 import { memo, useCallback, useState } from 'react'

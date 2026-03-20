@@ -1,4 +1,3 @@
-// src/types/index.ts
 export interface Product {
   id: number
   title: string

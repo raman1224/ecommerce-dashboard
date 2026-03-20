@@ -1,4 +1,3 @@
-// src/components/products/Pagination.tsx
 'use client'
 
 import { memo, useCallback, useMemo } from 'react'

@@ -1,4 +1,3 @@
-// src/components/ui/Skeleton.tsx
 'use client'
 
 import { memo } from 'react'

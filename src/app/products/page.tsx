@@ -1,4 +1,3 @@
-// src/app/products/page.tsx
 import { Suspense } from 'react'
 import { Metadata } from 'next'
 import { productApi } from '@/lib/api/endpoints'

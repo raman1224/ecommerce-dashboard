@@ -1,4 +1,3 @@
-// src/store/slices/cartSlice.ts
 import { createSlice, PayloadAction } from '@reduxjs/toolkit'
 import type { CartItem, Product } from '@/types'
 import toast from 'react-hot-toast'

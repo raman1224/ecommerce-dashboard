@@ -1,6 +1,3 @@
-
-
-// src/components/cart/CartDrawer.tsx
 'use client'
 
 import { memo, useCallback, useMemo } from 'react'

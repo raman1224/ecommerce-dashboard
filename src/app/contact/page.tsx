@@ -1,92 +1,3 @@
-// // src/app/contact/page.tsx
-// 'use client'
-
-// import { useState, FormEvent } from 'react'
-// import Button from '@/components/ui/Button'
-// import toast from 'react-hot-toast'
-
-// export default function ContactPage() {
-//   const [formData, setFormData] = useState({
-//     name: '',
-//     email: '',
-//     message: ''
-//   })
-//   const [isSubmitting, setIsSubmitting] = useState(false)
-
-//   const handleSubmit = async (e: FormEvent) => {
-//     e.preventDefault()
-//     setIsSubmitting(true)
-    
-//     // Simulate form submission
-//     await new Promise(resolve => setTimeout(resolve, 1000))
-    
-//     toast.success('Message sent successfully!')
-//     setFormData({ name: '', email: '', message: '' })
-//     setIsSubmitting(false)
-//   }
-
-//   return (
-//     <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
-//       <h1 className="text-4xl font-bold text-center mb-8">Contact Us</h1>
-      
-//       <div className="max-w-2xl mx-auto">
-//         <form onSubmit={handleSubmit} className="space-y-6">
-//           <div>
-//             <label className="block text-sm font-medium text-gray-700 mb-1">
-//               Name
-//             </label>
-//             <input
-//               type="text"
-//               value={formData.name}
-//               onChange={(e) => setFormData({ ...formData, name: e.target.value })}
-//               className="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary-500 focus:border-transparent"
-//               required
-//             />
-//           </div>
-          
-//           <div>
-//             <label className="block text-sm font-medium text-gray-700 mb-1">
-//               Email
-//             </label>
-//             <input
-//               type="email"
-//               value={formData.email}
-//               onChange={(e) => setFormData({ ...formData, email: e.target.value })}
-//               className="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary-500 focus:border-transparent"
-//               required
-//             />
-//           </div>
-          
-//           <div>
-//             <label className="block text-sm font-medium text-gray-700 mb-1">
-//               Message
-//             </label>
-//             <textarea
-//               value={formData.message}
-//               onChange={(e) => setFormData({ ...formData, message: e.target.value })}
-//               rows={5}
-//               className="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary-500 focus:border-transparent"
-//               required
-//             />
-//           </div>
-          
-//           <Button
-//             type="submit"
-//             variant="primary"
-//             size="lg"
-//             fullWidth
-//             isLoading={isSubmitting}
-//           >
-//             Send Message
-//           </Button>
-//         </form>
-//       </div>
-//     </div>
-//   )
-// }
-
-
-// src/app/contact/page.tsx
 'use client'
 
 import { useState } from 'react'
@@ -109,7 +20,7 @@ const contactInfo = [
   {
     icon: Phone,
     title: 'Phone',
-    details: ['+1 (555) 123-4567', '+1 (555) 987-6543'],
+    details: ['+977 97XXXXXXXXX', '+977 98XXXXXXXXX'],
     action: 'Call us',
     color: 'from-blue-500 to-blue-600'
   },
@@ -123,7 +34,7 @@ const contactInfo = [
   {
     icon: MapPin,
     title: 'Office',
-    details: ['123 Commerce Street', 'New York, NY 10001'],
+    details: ['Kathmandu', 'Bagmati, Nepal'],
     action: 'Visit us',
     color: 'from-green-500 to-green-600'
   },

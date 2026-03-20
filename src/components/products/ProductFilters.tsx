@@ -1,4 +1,3 @@
-// src/components/products/ProductFilters.tsx
 'use client'
 
 import { memo, useCallback, useState, useEffect } from 'react'

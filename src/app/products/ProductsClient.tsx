@@ -1,4 +1,3 @@
-// src/app/products/ProductsClient.tsx
 'use client'
 
 import { useState, useMemo, useEffect, useCallback } from 'react'

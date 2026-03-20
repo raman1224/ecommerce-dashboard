@@ -14,7 +14,7 @@ import Link from 'next/link'
 import Button from '@/components/ui/Button'
 import { motion } from 'framer-motion'
 
-// ✅ ICON MAP (fix for stringify error)
+// ICON MAP (fix for stringify error)
 const iconMap = {
   users: Users,
   shopping: ShoppingBag,
@@ -24,7 +24,7 @@ const iconMap = {
   headphones: Headphones,
 }
 
-// ✅ DATA (use string instead of component)
+// DATA (use string instead of component)
 const stats = [
   { label: 'Happy Customers', value: '50K+', icon: 'users' },
   { label: 'Products Sold', value: '100K+', icon: 'shopping' },

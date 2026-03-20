@@ -1,6 +1,3 @@
-
-
-// src/contexts/AuthContext.tsx
 'use client'
 
 import { createContext, useContext, useState, useCallback, ReactNode, useEffect } from 'react'

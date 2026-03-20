@@ -1,4 +1,3 @@
-// src/hooks/useAppSelector.ts
 import { TypedUseSelectorHook, useSelector, useDispatch } from 'react-redux'
 import type { RootState, AppDispatch } from '@/store/store'
 

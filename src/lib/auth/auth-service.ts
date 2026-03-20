@@ -1,4 +1,3 @@
-// src/lib/auth/auth-service.ts
 export interface User {
   id: number  // Changed from string to number to match your existing type
   email: string
